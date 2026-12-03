@@ -15,6 +15,7 @@ jobs:
   call-workflow:
     uses: skiptools/actions/.github/workflows/skip-framework.yml@v1
     with:
+      runs-on: "['macos-26']"
       # skip running local tests because they crash on macos-13
       #run-local-tests: false
       #runs-on: "['macos-13', 'macos-14', 'macos-15']"
